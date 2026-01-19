@@ -1,0 +1,15 @@
+[package]
+name = "solana-shred"
+version = "0.1.0"
+edition = "2021"
+authors = ["shooter"]
+description = "A CLI tool for decoding and analyzing Solana shreds and entries"
+license = "MIT"
+repository = "https://github.com/your/repo"
+readme = "README.md"
+
+[dependencies]
+bincode = "1.3"
+serde = { version = "1.0", features = ["derive"] }
+solana-entry = "1.18"
+clap = { version = "4", features = ["derive"] }
